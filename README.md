@@ -191,6 +191,7 @@ Contradictions are found only for a short list of common choices (package manage
 
 ## Limits
 
+- The tests have passed on Windows only so far. They are set up for macOS and Linux too, with Python 3.9 and 3.14, but those runs are pending.
 - Token counts are estimates. Built-in, claude.ai and MCP content is not counted, nor are agents and slash commands.
 - `.gitignore` support is basic: root file, simple patterns, no negation.
 - It cannot tell whether a rule is right, only that something about it looks off.
