@@ -1,0 +1,12 @@
+{
+  "name": "lean-memory",
+  "description": "The lean-memory skill for Claude Code.",
+  "owner": { "name": "hamzaalisayeed-eng" },
+  "plugins": [
+    {
+      "name": "lean-memory",
+      "source": "./",
+      "description": "Audit and prune CLAUDE.md, rules and auto memory; write durable memories and short handoff notes."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "lean-memory",
+  "description": "Keeps Claude Code's standing context small and true, and carries the right state between sessions.",
+  "version": "1.0.0",
+  "author": { "name": "hamzaalisayeed-eng" },
+  "repository": "https://github.com/hamzaalisayeed-eng/lean-memory",
+  "license": "MIT",
+  "keywords": ["memory", "context", "claude-md", "handoff"]
+}
